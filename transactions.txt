@@ -1,0 +1,9 @@
+Mon Dec 01 18:52:02 2025 | Deposit | 10000 | To account 5001
+Mon Dec 01 18:52:24 2025 | Withdraw | 500 | From account 5001
+Mon Dec 01 18:52:51 2025 | Transfer | 8000 | From account 5001 to 5002
+Mon Dec 01 19:10:10 2025
+ | Deposit | 15000 | From 5001 To 0
+Mon Dec 01 19:10:25 2025
+ | Withdraw | 500 | From 5001 To 0
+Mon Dec 01 19:10:38 2025
+ | Transfer | 500 | From 5001 To 5002
